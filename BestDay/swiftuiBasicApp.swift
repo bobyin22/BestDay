@@ -12,19 +12,19 @@ struct swiftuiBasicApp: App {
     var body: some Scene {
         WindowGroup {
             TabView {
-                HomeView()
+                TodayView()
 //                    .environmentObject(taskStore)
                     .tabItem {
-                        Label("Tasks", systemImage: "list.bullet")
+                        Label("感恩", systemImage: "heart.fill")
                     }
-                StateView()
+                DiaryListView()
 //                    .environmentObject(taskStore)
                     .tabItem {
-                        Label("Stats", systemImage: "chart.bar")
+                        Label("編輯", systemImage: "pencil")
                     }
-                SettingView()
+                EditView()
                     .tabItem {
-                        Label("Settings", systemImage: "gear")
+                        Label("日記", systemImage: "book.pages.fill")
                     }
             }
         }

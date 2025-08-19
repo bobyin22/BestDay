@@ -12,7 +12,7 @@ struct MyTask: Identifiable {
     var taskName: String
 }
 
-struct HomeView: View {
+struct TodayView: View {
     @State var tasks: [MyTask] = []
 
     var body: some View {
@@ -51,9 +51,14 @@ struct AddTaskView: View {
     @State private var name: String = ""
 
     var body: some View {
-        VStack {
-            TextField("Enter task name", text: $name)
-                .padding()
+        ZStack(alignment: .topLeading) {
+            GeometryReader { geometry in
+                PromptTextEditor(
+                    text: $name,
+                    prompt: "你今天心情的麼樣？☺️",
+                    height: geometry.size.height
+                )
+            }
         }
         .toolbar {
             ToolbarItem(placement: .navigationBarTrailing) {
@@ -66,7 +71,31 @@ struct AddTaskView: View {
     }
 }
 
+struct PromptTextEditor: View {
+    @Binding var text: String
+    let prompt: String
+    let height: CGFloat
+
+    var body: some View {
+        ZStack(alignment: .topLeading) {
+            TextEditor(text: $text)
+                .frame(height: height)
+                .padding(4)
+                .background(Color(.systemGray6))
+                .cornerRadius(8)
+
+            if text.isEmpty {
+                Text(prompt)
+                    .foregroundColor(.gray)
+                    .padding(.top, 12)
+                    .padding(.leading, 8)
+                    .allowsHitTesting(false)
+            }
+        }
+    }
+}
+
 
 #Preview {
-    HomeView()
+    TodayView()
 }
