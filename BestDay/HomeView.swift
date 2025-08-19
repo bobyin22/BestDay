@@ -19,8 +19,11 @@ struct HomeView: View {
         NavigationStack {
             VStack {
                 List {
-                    ForEach(tasks) { task in
-                        Text(task.taskName)
+                    Section(header: Text("項目")) {
+                        ForEach(tasks) { task in
+                            Text(task.taskName)
+                        }
+                        .onDelete(perform: delete)
                     }
                 }
             }
@@ -35,6 +38,10 @@ struct HomeView: View {
                 }
             }
         }
+    }
+
+    func delete(at offsets: IndexSet) {
+        tasks.remove(atOffsets: offsets)
     }
 }
 
