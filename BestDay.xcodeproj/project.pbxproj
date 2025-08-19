@@ -7,13 +7,13 @@
 	objects = {
 
 /* Begin PBXFileReference section */
-		4FB4F9662E419E5800DAFE69 /* swiftuiBasic.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = swiftuiBasic.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		4FB4F9662E419E5800DAFE69 /* BestDay.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = BestDay.app; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
-		4FB4F9682E419E5800DAFE69 /* swiftuiBasic */ = {
+		4FB4F9682E419E5800DAFE69 /* BestDay */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
-			path = swiftuiBasic;
+			path = BestDay;
 			sourceTree = "<group>";
 		};
 /* End PBXFileSystemSynchronizedRootGroup section */
@@ -32,7 +32,7 @@
 		4FB4F95D2E419E5800DAFE69 = {
 			isa = PBXGroup;
 			children = (
-				4FB4F9682E419E5800DAFE69 /* swiftuiBasic */,
+				4FB4F9682E419E5800DAFE69 /* BestDay */,
 				4FB4F9672E419E5800DAFE69 /* Products */,
 			);
 			sourceTree = "<group>";
@@ -40,7 +40,7 @@
 		4FB4F9672E419E5800DAFE69 /* Products */ = {
 			isa = PBXGroup;
 			children = (
-				4FB4F9662E419E5800DAFE69 /* swiftuiBasic.app */,
+				4FB4F9662E419E5800DAFE69 /* BestDay.app */,
 			);
 			name = Products;
 			sourceTree = "<group>";
@@ -48,9 +48,9 @@
 /* End PBXGroup section */
 
 /* Begin PBXNativeTarget section */
-		4FB4F9652E419E5800DAFE69 /* swiftuiBasic */ = {
+		4FB4F9652E419E5800DAFE69 /* BestDay */ = {
 			isa = PBXNativeTarget;
-			buildConfigurationList = 4FB4F9742E419E5A00DAFE69 /* Build configuration list for PBXNativeTarget "swiftuiBasic" */;
+			buildConfigurationList = 4FB4F9742E419E5A00DAFE69 /* Build configuration list for PBXNativeTarget "BestDay" */;
 			buildPhases = (
 				4FB4F9622E419E5800DAFE69 /* Sources */,
 				4FB4F9632E419E5800DAFE69 /* Frameworks */,
@@ -61,13 +61,13 @@
 			dependencies = (
 			);
 			fileSystemSynchronizedGroups = (
-				4FB4F9682E419E5800DAFE69 /* swiftuiBasic */,
+				4FB4F9682E419E5800DAFE69 /* BestDay */,
 			);
-			name = swiftuiBasic;
+			name = BestDay;
 			packageProductDependencies = (
 			);
 			productName = swiftuiBasic;
-			productReference = 4FB4F9662E419E5800DAFE69 /* swiftuiBasic.app */;
+			productReference = 4FB4F9662E419E5800DAFE69 /* BestDay.app */;
 			productType = "com.apple.product-type.application";
 		};
 /* End PBXNativeTarget section */
@@ -85,7 +85,7 @@
 					};
 				};
 			};
-			buildConfigurationList = 4FB4F9612E419E5800DAFE69 /* Build configuration list for PBXProject "swiftuiBasic" */;
+			buildConfigurationList = 4FB4F9612E419E5800DAFE69 /* Build configuration list for PBXProject "BestDay" */;
 			developmentRegion = en;
 			hasScannedForEncodings = 0;
 			knownRegions = (
@@ -99,7 +99,7 @@
 			projectDirPath = "";
 			projectRoot = "";
 			targets = (
-				4FB4F9652E419E5800DAFE69 /* swiftuiBasic */,
+				4FB4F9652E419E5800DAFE69 /* BestDay */,
 			);
 		};
 /* End PBXProject section */
@@ -251,7 +251,7 @@
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
-				DEVELOPMENT_ASSET_PATHS = "\"swiftuiBasic/Preview Content\"";
+				DEVELOPMENT_ASSET_PATHS = "\"BestDay/Preview Content\"";
 				DEVELOPMENT_TEAM = GUP3F3MX45;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
@@ -280,7 +280,7 @@
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
-				DEVELOPMENT_ASSET_PATHS = "\"swiftuiBasic/Preview Content\"";
+				DEVELOPMENT_ASSET_PATHS = "\"BestDay/Preview Content\"";
 				DEVELOPMENT_TEAM = GUP3F3MX45;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
@@ -305,7 +305,7 @@
 /* End XCBuildConfiguration section */
 
 /* Begin XCConfigurationList section */
-		4FB4F9612E419E5800DAFE69 /* Build configuration list for PBXProject "swiftuiBasic" */ = {
+		4FB4F9612E419E5800DAFE69 /* Build configuration list for PBXProject "BestDay" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
 				4FB4F9722E419E5A00DAFE69 /* Debug */,
@@ -314,7 +314,7 @@
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
-		4FB4F9742E419E5A00DAFE69 /* Build configuration list for PBXNativeTarget "swiftuiBasic" */ = {
+		4FB4F9742E419E5A00DAFE69 /* Build configuration list for PBXNativeTarget "BestDay" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
 				4FB4F9752E419E5A00DAFE69 /* Debug */,
