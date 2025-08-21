@@ -22,10 +22,6 @@ struct swiftuiBasicApp: App {
                     .tabItem {
                         Label("編輯", systemImage: "pencil")
                     }
-                EditView()
-                    .tabItem {
-                        Label("日記", systemImage: "book.pages.fill")
-                    }
             }
         }
     }
