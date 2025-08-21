@@ -14,14 +14,24 @@ struct DiaryDetailView: View {
     @State private var text: String = ""
 
     var body: some View {
-        ZStack(alignment: .topLeading) {
-            GeometryReader { geometry in
-                PromptTextEditor(
-                    text: $text,
-                    prompt: taskToEdit == nil ? "你今天心情怎麼樣？☺️" : "修改你的心情記錄...✍️",
-                    height: geometry.size.height
-                )
+        VStack(spacing: 0) {
+            dateFeelingHeader
+
+            // 日期區域
+            dateHeader
+                .padding(.horizontal)
+                .padding(.top, 8)
+
+            ZStack(alignment: .topLeading) {
+                GeometryReader { geometry in
+                    PromptTextEditor(
+                        text: $text,
+                        prompt: taskToEdit == nil ? "你今天心情怎麼樣？☺️" : "修改你的心情記錄...✍️",
+                        height: geometry.size.height
+                    )
+                }
             }
+
         }
         .onAppear {
             text = taskToEdit?.taskName ?? ""
@@ -43,6 +53,57 @@ struct DiaryDetailView: View {
             }
         }
     }
+}
+
+private var dateFeelingHeader: some View {
+    HStack {
+        Image(systemName: "calendar")
+            .padding(.top, 8)
+            .padding(.leading, 13)
+            .font(.title)
+        Spacer()
+        HStack {
+            Image(systemName: "heart")
+                .foregroundColor(.blue)
+                .font(.title2)
+            Image(systemName: "heart")
+                .foregroundColor(.blue)
+                .font(.title2)
+            Image(systemName: "heart")
+                .foregroundColor(.blue)
+                .font(.title2)
+            Image(systemName: "heart")
+                .foregroundColor(.blue)
+                .font(.title2)
+            Image(systemName: "heart")
+                .foregroundColor(.blue)
+                .font(.title2)
+        }
+        Spacer()
+    }
+    .padding(.top, 24)        // 上方增加更多空間
+    .padding(.leading, 28)    // 左側增加更多空間
+    .padding(.trailing, 28)   // 右側對稱
+    .padding(.bottom, 20)     // 下方適中空間
+}
+
+// 日期顯示元件
+private var dateHeader: some View {
+    VStack(alignment: .leading, spacing: 4) {
+        Text(todayDateString)
+            .font(.title2)
+            .fontWeight(.semibold)
+    }
+    .frame(maxWidth: .infinity, alignment: .leading)
+    .padding(.bottom, 8)
+}
+
+// 計算今天日期的字串
+private var todayDateString: String {
+    let formatter = DateFormatter()
+    formatter.dateFormat = "yyyy年 M月 d 日"
+    formatter.locale = Locale(identifier: "zh_TW")
+    return formatter.string(from: Date())
 }
 
 

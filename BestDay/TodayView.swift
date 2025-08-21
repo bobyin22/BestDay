@@ -10,6 +10,8 @@ import SwiftUI
 struct MyTask: Identifiable {
     let id = UUID()
     var taskName: String
+    var heartRating: Int = 0  // 新增：心情評分
+    var createdDate: Date = Date()  // 可選：創建日期
 }
 
 struct TodayView: View {
