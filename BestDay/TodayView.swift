@@ -26,8 +26,23 @@ struct TodayView: View {
                             NavigationLink {
                                 DiaryDetailView(tasks: $tasks, taskToEdit: task)
                             } label: {
-                                Text(task.taskName)
+                                HStack {
+                                    Image(systemName: "photo")
+                                        .resizable()
+                                        .scaledToFit()
+                                        .frame(width: 55, height: 55)
+                                    VStack(alignment: .leading) {
+                                        Text(task.taskName)
+                                        HeartRatingView(rating: .constant(task.heartRating))
+                                    }
+                                    VStack {
+                                        Text("27")
+                                        Text("星期三")
+                                    }
+                                }
+
                             }
+                            .frame(height: 80)
                         }
                         .onDelete(perform: delete)
                     }

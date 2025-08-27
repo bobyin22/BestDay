@@ -12,10 +12,11 @@ struct DiaryDetailView: View {
     @Binding var tasks: [MyTask]
     let taskToEdit: MyTask?
     @State private var text: String = ""
+    @State private var heartRating: Int = 0
 
     var body: some View {
         VStack(spacing: 0) {
-            dateFeelingHeader
+            HeartRatingView(rating: $heartRating)
 
             // 日期區域
             dateHeader
@@ -35,6 +36,7 @@ struct DiaryDetailView: View {
         }
         .onAppear {
             text = taskToEdit?.taskName ?? ""
+            heartRating = taskToEdit?.heartRating ?? 0
         }
         .toolbar {
             ToolbarItem(placement: .navigationBarTrailing) {
@@ -43,10 +45,11 @@ struct DiaryDetailView: View {
                         // 編輯：找到並更新
                         if let index = tasks.firstIndex(where: { $0.id == taskToEdit.id }) {
                             tasks[index].taskName = text
+                            tasks[index].heartRating = heartRating
                         }
                     } else {
                         // 新增
-                        tasks.append(MyTask(taskName: text))
+                        tasks.append(MyTask(taskName: text, heartRating: heartRating) )
                     }
                     dismiss()
                 }
@@ -55,36 +58,23 @@ struct DiaryDetailView: View {
     }
 }
 
-private var dateFeelingHeader: some View {
-    HStack {
-        Image(systemName: "calendar")
-            .padding(.top, 8)
-            .padding(.leading, 13)
-            .font(.title)
-        Spacer()
-        HStack {
-            Image(systemName: "heart")
-                .foregroundColor(.blue)
-                .font(.title2)
-            Image(systemName: "heart")
-                .foregroundColor(.blue)
-                .font(.title2)
-            Image(systemName: "heart")
-                .foregroundColor(.blue)
-                .font(.title2)
-            Image(systemName: "heart")
-                .foregroundColor(.blue)
-                .font(.title2)
-            Image(systemName: "heart")
-                .foregroundColor(.blue)
-                .font(.title2)
+struct HeartRatingView: View {
+    @Binding var rating: Int
+
+        var body: some View {
+            HStack(spacing: 2) {
+                ForEach(1...5, id: \.self) { index in
+                    Button(action: {
+                        rating = index
+                    }) {
+                        Image(systemName: index <= rating ? "heart.fill" : "heart")
+                            .foregroundColor(index <= rating ? .blue : .gray)
+                            .font(.title2)
+                    }
+                    .buttonStyle(.plain)
+                }
+            }
         }
-        Spacer()
-    }
-    .padding(.top, 24)        // 上方增加更多空間
-    .padding(.leading, 28)    // 左側增加更多空間
-    .padding(.trailing, 28)   // 右側對稱
-    .padding(.bottom, 20)     // 下方適中空間
 }
 
 // 日期顯示元件
