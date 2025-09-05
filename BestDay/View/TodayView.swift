@@ -7,13 +7,6 @@
 
 import SwiftUI
 
-struct MyTask: Identifiable {
-    let id = UUID()
-    var taskName: String
-    var heartRating: Int = 0  // 新增：心情評分
-    var createdDate: Date = Date()  // 可選：創建日期
-}
-
 struct TodayView: View {
     @State var tasks: [MyTask] = []
 
@@ -27,10 +20,34 @@ struct TodayView: View {
                                 DiaryDetailView(tasks: $tasks, taskToEdit: task)
                             } label: {
                                 HStack {
-                                    Image(systemName: "photo")
-                                        .resizable()
-                                        .scaledToFit()
-                                        .frame(width: 55, height: 55)
+                                    if let imageUrl = task.imageUrl, let url = URL(string: imageUrl) {
+                                        AsyncImage(url: url) { phase in
+                                            switch phase {
+                                            case .empty:
+                                                ProgressView()
+                                                    .frame(width: 55, height: 55)
+                                            case .success(let image):
+                                                image
+                                                    .resizable()
+                                                    .scaledToFit()
+                                                    .frame(width: 55, height: 55)
+                                            case .failure:
+                                                Image(systemName: "photo")
+                                                    .resizable()
+                                                    .scaledToFit()
+                                                    .frame(width: 55, height: 55)
+                                                    .foregroundColor(.gray)
+                                            @unknown default:
+                                                EmptyView()
+                                            }
+                                        }
+                                    } else {
+                                        Image(systemName: "photo")
+                                            .resizable()
+                                            .scaledToFit()
+                                            .frame(width: 55, height: 55)
+                                            .foregroundColor(.gray)
+                                    }
                                     VStack(alignment: .leading) {
                                         Text(task.taskName)
                                         HeartRatingView(rating: .constant(task.heartRating))

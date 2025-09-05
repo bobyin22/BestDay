@@ -6,7 +6,15 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		4F0529DA2E6A9EB6001DE4FC /* APIKey-Sample.plist in Resources */ = {isa = PBXBuildFile; fileRef = 4F0529D92E6A9EB6001DE4FC /* APIKey-Sample.plist */; };
+		4F0529DD2E6A9F8A001DE4FC /* APIKey.plist in Resources */ = {isa = PBXBuildFile; fileRef = 4F0529DC2E6A9F8A001DE4FC /* APIKey.plist */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXFileReference section */
+		4F0529D92E6A9EB6001DE4FC /* APIKey-Sample.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = "APIKey-Sample.plist"; sourceTree = "<group>"; };
+		4F0529DB2E6A9F42001DE4FC /* APIKey.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = APIKey.swift; sourceTree = "<group>"; };
+		4F0529DC2E6A9F8A001DE4FC /* APIKey.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = APIKey.plist; sourceTree = "<group>"; };
 		4FB4F9662E419E5800DAFE69 /* BestDay.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = BestDay.app; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
@@ -29,9 +37,20 @@
 /* End PBXFrameworksBuildPhase section */
 
 /* Begin PBXGroup section */
+		4F0529D62E6A9E53001DE4FC /* APIKey */ = {
+			isa = PBXGroup;
+			children = (
+				4F0529DC2E6A9F8A001DE4FC /* APIKey.plist */,
+				4F0529DB2E6A9F42001DE4FC /* APIKey.swift */,
+				4F0529D92E6A9EB6001DE4FC /* APIKey-Sample.plist */,
+			);
+			path = APIKey;
+			sourceTree = "<group>";
+		};
 		4FB4F95D2E419E5800DAFE69 = {
 			isa = PBXGroup;
 			children = (
+				4F0529D62E6A9E53001DE4FC /* APIKey */,
 				4FB4F9682E419E5800DAFE69 /* BestDay */,
 				4FB4F9672E419E5800DAFE69 /* Products */,
 			);
@@ -52,6 +71,7 @@
 			isa = PBXNativeTarget;
 			buildConfigurationList = 4FB4F9742E419E5A00DAFE69 /* Build configuration list for PBXNativeTarget "BestDay" */;
 			buildPhases = (
+				4F0527A22E684D31001DE4FC /* ShellScript */,
 				4FB4F9622E419E5800DAFE69 /* Sources */,
 				4FB4F9632E419E5800DAFE69 /* Frameworks */,
 				4FB4F9642E419E5800DAFE69 /* Resources */,
@@ -94,6 +114,8 @@
 			);
 			mainGroup = 4FB4F95D2E419E5800DAFE69;
 			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+			);
 			preferredProjectObjectVersion = 77;
 			productRefGroup = 4FB4F9672E419E5800DAFE69 /* Products */;
 			projectDirPath = "";
@@ -109,10 +131,33 @@
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				4F0529DD2E6A9F8A001DE4FC /* APIKey.plist in Resources */,
+				4F0529DA2E6A9EB6001DE4FC /* APIKey-Sample.plist in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 /* End PBXResourcesBuildPhase section */
+
+/* Begin PBXShellScriptBuildPhase section */
+		4F0527A22E684D31001DE4FC /* ShellScript */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+			);
+			outputFileListPaths = (
+			);
+			outputPaths = (
+				"$(SRCROOT)/APIKey/APIKey.plist",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "CONFIG_FILE_BASE_NAME=\"APIKey\"\n\nCONFIG_FILE_NAME=${CONFIG_FILE_BASE_NAME}.plist\nSAMPLE_CONFIG_FILE_NAME=${CONFIG_FILE_BASE_NAME}-Sample.plist\n\nCONFIG_FILE_PATH=$SRCROOT/APIKey/$CONFIG_FILE_NAME\nSAMPLE_CONFIG_FILE_PATH=$SRCROOT/APIKey/$SAMPLE_CONFIG_FILE_NAME\n\nif [ -f \"$CONFIG_FILE_PATH\" ]; then\n  echo \"$CONFIG_FILE_PATH exists.\"\nelse\n  echo \"$CONFIG_FILE_PATH does not exist, copying sample\"\n  cp -v \"${SAMPLE_CONFIG_FILE_PATH}\" \"${CONFIG_FILE_PATH}\"\nfi\n";
+		};
+/* End PBXShellScriptBuildPhase section */
 
 /* Begin PBXSourcesBuildPhase section */
 		4FB4F9622E419E5800DAFE69 /* Sources */ = {
@@ -254,7 +299,9 @@
 				DEVELOPMENT_ASSET_PATHS = "\"BestDay/Preview Content\"";
 				DEVELOPMENT_TEAM = GUP3F3MX45;
 				ENABLE_PREVIEWS = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "";
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
@@ -283,7 +330,9 @@
 				DEVELOPMENT_ASSET_PATHS = "\"BestDay/Preview Content\"";
 				DEVELOPMENT_TEAM = GUP3F3MX45;
 				ENABLE_PREVIEWS = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "";
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;

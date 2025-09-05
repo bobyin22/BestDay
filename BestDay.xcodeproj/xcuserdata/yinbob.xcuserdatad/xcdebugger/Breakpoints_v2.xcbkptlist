@@ -7,391 +7,129 @@
       <BreakpointProxy
          BreakpointExtensionID = "Xcode.Breakpoint.FileBreakpoint">
          <BreakpointContent
-            uuid = "83D321E9-7DE8-4CB2-A3FF-96E7AE2092D7"
-            shouldBeEnabled = "Yes"
+            uuid = "D05E116B-9402-4AB1-AD43-CD5AD8A4B70F"
+            shouldBeEnabled = "No"
             ignoreCount = "0"
             continueAfterRunningActions = "No"
-            filePath = "swiftuiBasic/ObservedObject/MyView.swift"
+            filePath = "BestDay/DiaryDetailView.swift"
             startingColumnNumber = "9223372036854775807"
             endingColumnNumber = "9223372036854775807"
-            startingLineNumber = "11"
-            endingLineNumber = "11"
-            landmarkName = "DataModel"
-            landmarkType = "3">
-            <Locations>
-               <Location
-                  uuid = "83D321E9-7DE8-4CB2-A3FF-96E7AE2092D7 - 3c7fdd4be2f78a94"
-                  shouldBeEnabled = "Yes"
-                  ignoreCount = "0"
-                  continueAfterRunningActions = "No"
-                  symbolName = "property wrapper backing initializer of swiftuiBasic.DataModel.name : Swift.String"
-                  moduleName = "swiftuiBasic.debug.dylib"
-                  usesParentBreakpointCondition = "Yes"
-                  urlString = "file:///Users/yinbob/Desktop/swiftuiBasic/swiftuiBasic/ObservedObject/MyView.swift"
-                  startingColumnNumber = "9223372036854775807"
-                  endingColumnNumber = "9223372036854775807"
-                  startingLineNumber = "0"
-                  endingLineNumber = "0">
-               </Location>
-               <Location
-                  uuid = "83D321E9-7DE8-4CB2-A3FF-96E7AE2092D7 - ff7c29c16beb1cbe"
-                  shouldBeEnabled = "Yes"
-                  ignoreCount = "0"
-                  continueAfterRunningActions = "No"
-                  symbolName = "swiftuiBasic.DataModel.name.getter : Swift.String"
-                  moduleName = "swiftuiBasic.debug.dylib"
-                  usesParentBreakpointCondition = "Yes"
-                  urlString = "file:///Users/yinbob/Desktop/swiftuiBasic/swiftuiBasic/ObservedObject/MyView.swift"
-                  startingColumnNumber = "9223372036854775807"
-                  endingColumnNumber = "9223372036854775807"
-                  startingLineNumber = "0"
-                  endingLineNumber = "0">
-               </Location>
-               <Location
-                  uuid = "83D321E9-7DE8-4CB2-A3FF-96E7AE2092D7 - c4e446fdc0e42e1f"
-                  shouldBeEnabled = "Yes"
-                  ignoreCount = "0"
-                  continueAfterRunningActions = "No"
-                  symbolName = "swiftuiBasic.DataModel.name.setter : Swift.String"
-                  moduleName = "swiftuiBasic.debug.dylib"
-                  usesParentBreakpointCondition = "Yes"
-                  urlString = "file:///Users/yinbob/Desktop/swiftuiBasic/swiftuiBasic/ObservedObject/MyView.swift"
-                  startingColumnNumber = "9223372036854775807"
-                  endingColumnNumber = "9223372036854775807"
-                  startingLineNumber = "11"
-                  endingLineNumber = "11">
-               </Location>
-               <Location
-                  uuid = "83D321E9-7DE8-4CB2-A3FF-96E7AE2092D7 - eb65efdf899dc200"
-                  shouldBeEnabled = "Yes"
-                  ignoreCount = "0"
-                  continueAfterRunningActions = "No"
-                  symbolName = "swiftuiBasic.DataModel.name.modify : Swift.String"
-                  moduleName = "swiftuiBasic.debug.dylib"
-                  usesParentBreakpointCondition = "Yes"
-                  urlString = "file:///Users/yinbob/Desktop/swiftuiBasic/swiftuiBasic/ObservedObject/MyView.swift"
-                  startingColumnNumber = "9223372036854775807"
-                  endingColumnNumber = "9223372036854775807"
-                  startingLineNumber = "11"
-                  endingLineNumber = "11">
-               </Location>
-               <Location
-                  uuid = "83D321E9-7DE8-4CB2-A3FF-96E7AE2092D7 - 452a08c35087be7"
-                  shouldBeEnabled = "Yes"
-                  ignoreCount = "0"
-                  continueAfterRunningActions = "No"
-                  symbolName = "swiftuiBasic.DataModel.name.modify : Swift.String with unmangled suffix &quot;.resume.0&quot;"
-                  moduleName = "swiftuiBasic.debug.dylib"
-                  usesParentBreakpointCondition = "Yes"
-                  urlString = "file:///%3Ccompiler-generated%3E"
-                  startingColumnNumber = "9223372036854775807"
-                  endingColumnNumber = "9223372036854775807"
-                  startingLineNumber = "0"
-                  endingLineNumber = "0">
-               </Location>
-               <Location
-                  uuid = "83D321E9-7DE8-4CB2-A3FF-96E7AE2092D7 - 498ce931ecaeac5b"
-                  shouldBeEnabled = "Yes"
-                  ignoreCount = "0"
-                  continueAfterRunningActions = "No"
-                  symbolName = "swiftuiBasic.DataModel.$name.getter : Combine.Published&lt;Swift.String&gt;.Publisher"
-                  moduleName = "swiftuiBasic.debug.dylib"
-                  usesParentBreakpointCondition = "Yes"
-                  urlString = "file:///Users/yinbob/Desktop/swiftuiBasic/swiftuiBasic/ObservedObject/MyView.swift"
-                  startingColumnNumber = "9223372036854775807"
-                  endingColumnNumber = "9223372036854775807"
-                  startingLineNumber = "0"
-                  endingLineNumber = "0">
-               </Location>
-               <Location
-                  uuid = "83D321E9-7DE8-4CB2-A3FF-96E7AE2092D7 - fae22714ee46daf2"
-                  shouldBeEnabled = "Yes"
-                  ignoreCount = "0"
-                  continueAfterRunningActions = "No"
-                  symbolName = "swiftuiBasic.DataModel.$name.setter : Combine.Published&lt;Swift.String&gt;.Publisher"
-                  moduleName = "swiftuiBasic.debug.dylib"
-                  usesParentBreakpointCondition = "Yes"
-                  urlString = "file:///Users/yinbob/Desktop/swiftuiBasic/swiftuiBasic/ObservedObject/MyView.swift"
-                  startingColumnNumber = "9223372036854775807"
-                  endingColumnNumber = "9223372036854775807"
-                  startingLineNumber = "11"
-                  endingLineNumber = "11">
-               </Location>
-               <Location
-                  uuid = "83D321E9-7DE8-4CB2-A3FF-96E7AE2092D7 - 45a4012729fa9e3"
-                  shouldBeEnabled = "Yes"
-                  ignoreCount = "0"
-                  continueAfterRunningActions = "No"
-                  symbolName = "swiftuiBasic.DataModel.$name.modify : Combine.Published&lt;Swift.String&gt;.Publisher"
-                  moduleName = "swiftuiBasic.debug.dylib"
-                  usesParentBreakpointCondition = "Yes"
-                  urlString = "file:///Users/yinbob/Desktop/swiftuiBasic/swiftuiBasic/ObservedObject/MyView.swift"
-                  startingColumnNumber = "9223372036854775807"
-                  endingColumnNumber = "9223372036854775807"
-                  startingLineNumber = "11"
-                  endingLineNumber = "11">
-               </Location>
-               <Location
-                  uuid = "83D321E9-7DE8-4CB2-A3FF-96E7AE2092D7 - 9a409012deb1b736"
-                  shouldBeEnabled = "Yes"
-                  ignoreCount = "0"
-                  continueAfterRunningActions = "No"
-                  symbolName = "swiftuiBasic.DataModel.$name.modify : Combine.Published&lt;Swift.String&gt;.Publisher with unmangled suffix &quot;.resume.0&quot;"
-                  moduleName = "swiftuiBasic.debug.dylib"
-                  usesParentBreakpointCondition = "Yes"
-                  urlString = "file:///%3Ccompiler-generated%3E"
-                  startingColumnNumber = "9223372036854775807"
-                  endingColumnNumber = "9223372036854775807"
-                  startingLineNumber = "0"
-                  endingLineNumber = "0">
-               </Location>
-            </Locations>
+            startingLineNumber = "100"
+            endingLineNumber = "100"
+            landmarkName = "body"
+            landmarkType = "24">
          </BreakpointContent>
       </BreakpointProxy>
       <BreakpointProxy
          BreakpointExtensionID = "Xcode.Breakpoint.FileBreakpoint">
          <BreakpointContent
-            uuid = "AE3C0AE5-CFA3-4F75-AB78-C83B441A15DA"
-            shouldBeEnabled = "Yes"
+            uuid = "BC3F17C2-F1B3-407D-816F-59FBA403C04A"
+            shouldBeEnabled = "No"
             ignoreCount = "0"
             continueAfterRunningActions = "No"
-            filePath = "swiftuiBasic/ObservedObject/MyView.swift"
+            filePath = "BestDay/DiaryDetailView.swift"
             startingColumnNumber = "9223372036854775807"
             endingColumnNumber = "9223372036854775807"
-            startingLineNumber = "12"
-            endingLineNumber = "12"
-            landmarkName = "DataModel"
-            landmarkType = "3">
-            <Locations>
-               <Location
-                  uuid = "AE3C0AE5-CFA3-4F75-AB78-C83B441A15DA - 3bd8022b67fa87ea"
-                  shouldBeEnabled = "Yes"
-                  ignoreCount = "0"
-                  continueAfterRunningActions = "No"
-                  symbolName = "property wrapper backing initializer of swiftuiBasic.DataModel.isEnabled : Swift.Bool"
-                  moduleName = "swiftuiBasic.debug.dylib"
-                  usesParentBreakpointCondition = "Yes"
-                  urlString = "file:///Users/yinbob/Desktop/swiftuiBasic/swiftuiBasic/ObservedObject/MyView.swift"
-                  startingColumnNumber = "9223372036854775807"
-                  endingColumnNumber = "9223372036854775807"
-                  startingLineNumber = "0"
-                  endingLineNumber = "0">
-               </Location>
-               <Location
-                  uuid = "AE3C0AE5-CFA3-4F75-AB78-C83B441A15DA - 89d51264c66ac1bc"
-                  shouldBeEnabled = "Yes"
-                  ignoreCount = "0"
-                  continueAfterRunningActions = "No"
-                  symbolName = "swiftuiBasic.DataModel.isEnabled.getter : Swift.Bool"
-                  moduleName = "swiftuiBasic.debug.dylib"
-                  usesParentBreakpointCondition = "Yes"
-                  urlString = "file:///Users/yinbob/Desktop/swiftuiBasic/swiftuiBasic/ObservedObject/MyView.swift"
-                  startingColumnNumber = "9223372036854775807"
-                  endingColumnNumber = "9223372036854775807"
-                  startingLineNumber = "0"
-                  endingLineNumber = "0">
-               </Location>
-               <Location
-                  uuid = "AE3C0AE5-CFA3-4F75-AB78-C83B441A15DA - 54f91c510e7feb3c"
-                  shouldBeEnabled = "Yes"
-                  ignoreCount = "0"
-                  continueAfterRunningActions = "No"
-                  symbolName = "swiftuiBasic.DataModel.isEnabled.setter : Swift.Bool"
-                  moduleName = "swiftuiBasic.debug.dylib"
-                  usesParentBreakpointCondition = "Yes"
-                  urlString = "file:///Users/yinbob/Desktop/swiftuiBasic/swiftuiBasic/ObservedObject/MyView.swift"
-                  startingColumnNumber = "9223372036854775807"
-                  endingColumnNumber = "9223372036854775807"
-                  startingLineNumber = "12"
-                  endingLineNumber = "12">
-               </Location>
-               <Location
-                  uuid = "AE3C0AE5-CFA3-4F75-AB78-C83B441A15DA - fbb36222c63ae92f"
-                  shouldBeEnabled = "Yes"
-                  ignoreCount = "0"
-                  continueAfterRunningActions = "No"
-                  symbolName = "swiftuiBasic.DataModel.isEnabled.modify : Swift.Bool"
-                  moduleName = "swiftuiBasic.debug.dylib"
-                  usesParentBreakpointCondition = "Yes"
-                  urlString = "file:///Users/yinbob/Desktop/swiftuiBasic/swiftuiBasic/ObservedObject/MyView.swift"
-                  startingColumnNumber = "9223372036854775807"
-                  endingColumnNumber = "9223372036854775807"
-                  startingLineNumber = "12"
-                  endingLineNumber = "12">
-               </Location>
-               <Location
-                  uuid = "AE3C0AE5-CFA3-4F75-AB78-C83B441A15DA - 62ab65dfdd8d7ee5"
-                  shouldBeEnabled = "Yes"
-                  ignoreCount = "0"
-                  continueAfterRunningActions = "No"
-                  symbolName = "swiftuiBasic.DataModel.isEnabled.modify : Swift.Bool with unmangled suffix &quot;.resume.0&quot;"
-                  moduleName = "swiftuiBasic.debug.dylib"
-                  usesParentBreakpointCondition = "Yes"
-                  urlString = "file:///%3Ccompiler-generated%3E"
-                  startingColumnNumber = "9223372036854775807"
-                  endingColumnNumber = "9223372036854775807"
-                  startingLineNumber = "0"
-                  endingLineNumber = "0">
-               </Location>
-               <Location
-                  uuid = "AE3C0AE5-CFA3-4F75-AB78-C83B441A15DA - ccde100761a7d659"
-                  shouldBeEnabled = "Yes"
-                  ignoreCount = "0"
-                  continueAfterRunningActions = "No"
-                  symbolName = "swiftuiBasic.DataModel.$isEnabled.getter : Combine.Published&lt;Swift.Bool&gt;.Publisher"
-                  moduleName = "swiftuiBasic.debug.dylib"
-                  usesParentBreakpointCondition = "Yes"
-                  urlString = "file:///Users/yinbob/Desktop/swiftuiBasic/swiftuiBasic/ObservedObject/MyView.swift"
-                  startingColumnNumber = "9223372036854775807"
-                  endingColumnNumber = "9223372036854775807"
-                  startingLineNumber = "0"
-                  endingLineNumber = "0">
-               </Location>
-               <Location
-                  uuid = "AE3C0AE5-CFA3-4F75-AB78-C83B441A15DA - b32b160e788618d1"
-                  shouldBeEnabled = "Yes"
-                  ignoreCount = "0"
-                  continueAfterRunningActions = "No"
-                  symbolName = "swiftuiBasic.DataModel.$isEnabled.setter : Combine.Published&lt;Swift.Bool&gt;.Publisher"
-                  moduleName = "swiftuiBasic.debug.dylib"
-                  usesParentBreakpointCondition = "Yes"
-                  urlString = "file:///Users/yinbob/Desktop/swiftuiBasic/swiftuiBasic/ObservedObject/MyView.swift"
-                  startingColumnNumber = "9223372036854775807"
-                  endingColumnNumber = "9223372036854775807"
-                  startingLineNumber = "12"
-                  endingLineNumber = "12">
-               </Location>
-               <Location
-                  uuid = "AE3C0AE5-CFA3-4F75-AB78-C83B441A15DA - c49ec91d136349c0"
-                  shouldBeEnabled = "Yes"
-                  ignoreCount = "0"
-                  continueAfterRunningActions = "No"
-                  symbolName = "swiftuiBasic.DataModel.$isEnabled.modify : Combine.Published&lt;Swift.Bool&gt;.Publisher"
-                  moduleName = "swiftuiBasic.debug.dylib"
-                  usesParentBreakpointCondition = "Yes"
-                  urlString = "file:///Users/yinbob/Desktop/swiftuiBasic/swiftuiBasic/ObservedObject/MyView.swift"
-                  startingColumnNumber = "9223372036854775807"
-                  endingColumnNumber = "9223372036854775807"
-                  startingLineNumber = "12"
-                  endingLineNumber = "12">
-               </Location>
-               <Location
-                  uuid = "AE3C0AE5-CFA3-4F75-AB78-C83B441A15DA - fda76a466500abbf"
-                  shouldBeEnabled = "Yes"
-                  ignoreCount = "0"
-                  continueAfterRunningActions = "No"
-                  symbolName = "swiftuiBasic.DataModel.$isEnabled.modify : Combine.Published&lt;Swift.Bool&gt;.Publisher with unmangled suffix &quot;.resume.0&quot;"
-                  moduleName = "swiftuiBasic.debug.dylib"
-                  usesParentBreakpointCondition = "Yes"
-                  urlString = "file:///%3Ccompiler-generated%3E"
-                  startingColumnNumber = "9223372036854775807"
-                  endingColumnNumber = "9223372036854775807"
-                  startingLineNumber = "0"
-                  endingLineNumber = "0">
-               </Location>
-            </Locations>
+            startingLineNumber = "106"
+            endingLineNumber = "106"
+            landmarkName = "body"
+            landmarkType = "24">
          </BreakpointContent>
       </BreakpointProxy>
       <BreakpointProxy
          BreakpointExtensionID = "Xcode.Breakpoint.FileBreakpoint">
          <BreakpointContent
-            uuid = "57D2309D-6F9F-4608-A3E4-D8B845FE3ABE"
+            uuid = "5F91D707-F0FA-48EB-AC4F-FF5D7202EA96"
+            shouldBeEnabled = "No"
+            ignoreCount = "0"
+            continueAfterRunningActions = "No"
+            filePath = "BestDay/DiaryDetailView.swift"
+            startingColumnNumber = "9223372036854775807"
+            endingColumnNumber = "9223372036854775807"
+            startingLineNumber = "93"
+            endingLineNumber = "93"
+            landmarkName = "body"
+            landmarkType = "24">
+         </BreakpointContent>
+      </BreakpointProxy>
+      <BreakpointProxy
+         BreakpointExtensionID = "Xcode.Breakpoint.FileBreakpoint">
+         <BreakpointContent
+            uuid = "23203294-EAD1-42EE-AD6E-E6DC506910F3"
+            shouldBeEnabled = "No"
+            ignoreCount = "0"
+            continueAfterRunningActions = "No"
+            filePath = "BestDay/TodayView.swift"
+            startingColumnNumber = "9223372036854775807"
+            endingColumnNumber = "9223372036854775807"
+            startingLineNumber = "80"
+            endingLineNumber = "80"
+            landmarkName = "body"
+            landmarkType = "24">
+         </BreakpointContent>
+      </BreakpointProxy>
+      <BreakpointProxy
+         BreakpointExtensionID = "Xcode.Breakpoint.FileBreakpoint">
+         <BreakpointContent
+            uuid = "0B0F045A-655F-4B13-99AC-70599F453EC5"
             shouldBeEnabled = "Yes"
             ignoreCount = "0"
             continueAfterRunningActions = "No"
-            filePath = "swiftuiBasic/ObservedObject/MyView.swift"
+            filePath = "BestDay/DiaryDetailView.swift"
             startingColumnNumber = "9223372036854775807"
             endingColumnNumber = "9223372036854775807"
-            startingLineNumber = "25"
-            endingLineNumber = "25"
-            landmarkName = "MySubView"
-            landmarkType = "14">
-            <Locations>
-               <Location
-                  uuid = "57D2309D-6F9F-4608-A3E4-D8B845FE3ABE - fbffc1c42e175d65"
-                  shouldBeEnabled = "Yes"
-                  ignoreCount = "0"
-                  continueAfterRunningActions = "No"
-                  symbolName = "property wrapper backing initializer of swiftuiBasic.MySubView.model : swiftuiBasic.DataModel"
-                  moduleName = "swiftuiBasic.debug.dylib"
-                  usesParentBreakpointCondition = "Yes"
-                  urlString = "file:///Users/yinbob/Desktop/swiftuiBasic/swiftuiBasic/ObservedObject/MyView.swift"
-                  startingColumnNumber = "9223372036854775807"
-                  endingColumnNumber = "9223372036854775807"
-                  startingLineNumber = "0"
-                  endingLineNumber = "0">
-               </Location>
-               <Location
-                  uuid = "57D2309D-6F9F-4608-A3E4-D8B845FE3ABE - 73ca8b6981e0490f"
-                  shouldBeEnabled = "Yes"
-                  ignoreCount = "0"
-                  continueAfterRunningActions = "No"
-                  symbolName = "swiftuiBasic.MySubView.model.getter : swiftuiBasic.DataModel"
-                  moduleName = "swiftuiBasic.debug.dylib"
-                  usesParentBreakpointCondition = "Yes"
-                  urlString = "file:///Users/yinbob/Desktop/swiftuiBasic/swiftuiBasic/ObservedObject/MyView.swift"
-                  startingColumnNumber = "9223372036854775807"
-                  endingColumnNumber = "9223372036854775807"
-                  startingLineNumber = "0"
-                  endingLineNumber = "0">
-               </Location>
-               <Location
-                  uuid = "57D2309D-6F9F-4608-A3E4-D8B845FE3ABE - 3ca7def6aa7dec78"
-                  shouldBeEnabled = "Yes"
-                  ignoreCount = "0"
-                  continueAfterRunningActions = "No"
-                  symbolName = "swiftuiBasic.MySubView.model.setter : swiftuiBasic.DataModel"
-                  moduleName = "swiftuiBasic.debug.dylib"
-                  usesParentBreakpointCondition = "Yes"
-                  urlString = "file:///Users/yinbob/Desktop/swiftuiBasic/swiftuiBasic/ObservedObject/MyView.swift"
-                  startingColumnNumber = "9223372036854775807"
-                  endingColumnNumber = "9223372036854775807"
-                  startingLineNumber = "25"
-                  endingLineNumber = "25">
-               </Location>
-               <Location
-                  uuid = "57D2309D-6F9F-4608-A3E4-D8B845FE3ABE - 1f37076553d21249"
-                  shouldBeEnabled = "Yes"
-                  ignoreCount = "0"
-                  continueAfterRunningActions = "No"
-                  symbolName = "swiftuiBasic.MySubView.model.modify : swiftuiBasic.DataModel"
-                  moduleName = "swiftuiBasic.debug.dylib"
-                  usesParentBreakpointCondition = "Yes"
-                  urlString = "file:///Users/yinbob/Desktop/swiftuiBasic/swiftuiBasic/ObservedObject/MyView.swift"
-                  startingColumnNumber = "9223372036854775807"
-                  endingColumnNumber = "9223372036854775807"
-                  startingLineNumber = "25"
-                  endingLineNumber = "25">
-               </Location>
-               <Location
-                  uuid = "57D2309D-6F9F-4608-A3E4-D8B845FE3ABE - c9ca5140b345e476"
-                  shouldBeEnabled = "Yes"
-                  ignoreCount = "0"
-                  continueAfterRunningActions = "No"
-                  symbolName = "swiftuiBasic.MySubView.model.modify : swiftuiBasic.DataModel with unmangled suffix &quot;.resume.0&quot;"
-                  moduleName = "swiftuiBasic.debug.dylib"
-                  usesParentBreakpointCondition = "Yes"
-                  urlString = "file:///%3Ccompiler-generated%3E"
-                  startingColumnNumber = "9223372036854775807"
-                  endingColumnNumber = "9223372036854775807"
-                  startingLineNumber = "0"
-                  endingLineNumber = "0">
-               </Location>
-               <Location
-                  uuid = "57D2309D-6F9F-4608-A3E4-D8B845FE3ABE - a4bfaa624cf3058c"
-                  shouldBeEnabled = "Yes"
-                  ignoreCount = "0"
-                  continueAfterRunningActions = "No"
-                  symbolName = "swiftuiBasic.MySubView.$model.getter : SwiftUI.ObservedObject&lt;swiftuiBasic.DataModel&gt;.Wrapper"
-                  moduleName = "swiftuiBasic.debug.dylib"
-                  usesParentBreakpointCondition = "Yes"
-                  urlString = "file:///Users/yinbob/Desktop/swiftuiBasic/swiftuiBasic/ObservedObject/MyView.swift"
-                  startingColumnNumber = "9223372036854775807"
-                  endingColumnNumber = "9223372036854775807"
-                  startingLineNumber = "25"
-                  endingLineNumber = "25">
-               </Location>
-            </Locations>
+            startingLineNumber = "42"
+            endingLineNumber = "42"
+            landmarkName = "body"
+            landmarkType = "24">
+         </BreakpointContent>
+      </BreakpointProxy>
+      <BreakpointProxy
+         BreakpointExtensionID = "Xcode.Breakpoint.FileBreakpoint">
+         <BreakpointContent
+            uuid = "8406CD60-A16B-48D0-83B6-8981A287D1F9"
+            shouldBeEnabled = "No"
+            ignoreCount = "0"
+            continueAfterRunningActions = "No"
+            filePath = "BestDay/View/DiaryDetailView.swift"
+            startingColumnNumber = "9223372036854775807"
+            endingColumnNumber = "9223372036854775807"
+            startingLineNumber = "146"
+            endingLineNumber = "146"
+            landmarkName = "txtToImg_GoogleCustomSearch(prompt:)"
+            landmarkType = "7">
+         </BreakpointContent>
+      </BreakpointProxy>
+      <BreakpointProxy
+         BreakpointExtensionID = "Xcode.Breakpoint.FileBreakpoint">
+         <BreakpointContent
+            uuid = "77C2DF92-D8FC-42F5-8A7D-7BC261F98A5F"
+            shouldBeEnabled = "Yes"
+            ignoreCount = "0"
+            continueAfterRunningActions = "No"
+            filePath = "BestDay/View/DiaryDetailView.swift"
+            startingColumnNumber = "9223372036854775807"
+            endingColumnNumber = "9223372036854775807"
+            startingLineNumber = "70"
+            endingLineNumber = "70"
+            landmarkName = "body"
+            landmarkType = "24">
+         </BreakpointContent>
+      </BreakpointProxy>
+      <BreakpointProxy
+         BreakpointExtensionID = "Xcode.Breakpoint.FileBreakpoint">
+         <BreakpointContent
+            uuid = "B76CC121-F484-45BE-8042-D42567DA06C1"
+            shouldBeEnabled = "Yes"
+            ignoreCount = "0"
+            continueAfterRunningActions = "No"
+            filePath = "BestDay/View/DiaryDetailView.swift"
+            startingColumnNumber = "9223372036854775807"
+            endingColumnNumber = "9223372036854775807"
+            startingLineNumber = "76"
+            endingLineNumber = "76"
+            landmarkName = "body"
+            landmarkType = "24">
          </BreakpointContent>
       </BreakpointProxy>
    </Breakpoints>
